@@ -1,0 +1,6 @@
+A-phase: 16 passed in 0.06s
+M1-ip-masking-disabled: returncode=1 restored_sha_ok=True
+M2-jti-blacklist-not-written: returncode=1 restored_sha_ok=True
+M3-role-change-no-version-bump: returncode=1 restored_sha_ok=True
+C-phase: 16 passed in 0.03s
+MUTATION CHECK: PASS (mutants caught 3/3)
